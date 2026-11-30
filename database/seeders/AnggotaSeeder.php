@@ -13,6 +13,7 @@ class AnggotaSeeder extends Seeder
             'nama' => 'Nama Wali Kelas',
             'ptn' => 'Wali kelas ITA 1022',
             'is_guru' => true,
+            'foto' => 'PakMa.jpg',
         ]);
 
         $data = [
@@ -30,11 +31,19 @@ class AnggotaSeeder extends Seeder
             ['Fauzan', 'FAPET UB'],
         ];
 
+        $foto = [
+            'Jamal' => 'Jamal.jpg', 'Auliyah' => 'Aulia.jpg', 'Alyaa' => 'Alya.jpg',
+            'Arief' => 'Arief.jpg', 'Safira' => 'Safira.jpg', 'Taufiq' => 'Taufiq.jpg',
+            'Fadhil' => 'Fadhil.jpg', 'Alfons' => 'Alfons.jpg', 'Annisa' => 'Annisa.jpg',
+            'Valen' => 'Valen.jpg', 'Andre' => 'Andre.jpg', 'Fauzan' => 'Fauzan.jpg',
+        ];
+
         foreach ($data as $i => $d) {
             Anggota::create([
                 'nama' => $d[0],
                 'ptn' => $d[1],
                 'sekolah' => $d[2] ?? 'Belum diisi',
+                'foto' => $foto[$d[0]],
                 'urutan' => $i + 1,
             ]);
         }
