@@ -37,8 +37,8 @@
         <svg class="dd hide" style="right:8%;top:40px;color:#7aa7e8;width:90px;height:90px"><use href="#cloud"/></svg>
         <h2>Profil kelas</h2>
         <div class="txt">
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
-            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim.</p>
+            <p>Haloo semua, salam kenal. Selamat datang di web kelas kami.</p>
+            <p>ITA1022</p>
         </div>
     </section>
 
