@@ -20,10 +20,10 @@ class AnggotaSeeder extends Seeder
         $data = [
             ['Jamal', 'FH UI', 'SMAN 6 PPU', 'Jamal.jpg'],
             ['Auliyah', 'FKG UB', 'SMAS Muhammadiyah 1 Balikpapan','Aulia.jpg'],
-            ['Alyaa', 'FK UNPAD', 'SMAN 4 Balikpapan,', 'Alya.jpg'],
+            ['Alyaa', 'FK UNPAD', 'SMAN 4 Balikpapan', 'Alya.jpg'],
             ['Arief', 'FK UNMUL','MAN 2 Samarinda', 'Arief.jpg'],
             ['Safira', 'FK UNDIP', 'SMAN 1 Balikpapan', 'Safira.jpg'],
-            ['Taufiq', 'STEI ITB', 'SMK Negeri 1 Balikpapan', 'Taufiq.jpg'],
+            ['Taufiq', 'STEI ITB', 'SMKN 1 Balikpapan', 'Taufiq.jpg'],
             ['Fadhil', 'FT UB', 'SMA IT Istiqomah Balikpapan', 'Fadhil.jpg'],
             ['Alfons', 'FF UNAIR', 'SMAN 1 Tenggarong', 'Alfons.jpg'],
             ['Annisa', 'FK UI', 'SMAN 3 Bandung', 'Annisa.jpg'],
